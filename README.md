@@ -18,13 +18,14 @@ I build web products end to end, from requirements to deployment, with Python, T
 
 ## Toolbox
 
-- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C++
-- **Frontend:** React, Next.js, Tailwind CSS, Zustand
-- **Backend:** Django / DRF, FastAPI, Fastify, Node.js, REST APIs, JWT
-- **Data:** PostgreSQL, MongoDB, SQLite, Prisma, Supabase, Firebase
-- **AI:** LangChain, LangGraph, RAG, vector databases, AI agents, OpenAI, Anthropic and Gemini APIs, Claude Code
-- **Cloud & DevOps:** AWS (S3), Google Cloud (deployment), Docker, GitHub Actions, Vercel, Railway
-- **Testing & tools:** Selenium, Cypress, Playwright, Postman, Git
+- **Languages:** Python, JavaScript, TypeScript, Java, C++, C, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, Zustand, Framer Motion, HTML5, CSS3, Bootstrap
+- **Backend:** Node.js, Fastify, Django, Django REST Framework, FastAPI, REST APIs, JWT Authentication, Zod
+- **Databases:** PostgreSQL, Prisma, MongoDB, SQLite, Supabase, Firebase
+- **AI / LLM:** LangChain, LangGraph, RAG, Vector Databases, Function Calling, AI Agents, Prompt Engineering, Hugging Face, OpenRouter, OpenAI API, Gemini API, Anthropic Claude API
+- **Data Science / ML:** Pandas, NumPy, scikit-learn
+- **Tools & DevOps:** Git, GitHub, Docker, CI/CD (GitHub Actions), Vercel, Railway, AWS (S3), Google Cloud (deployment), Selenium, Cypress, Playwright, Postman
+- **Foundations:** Data Structures & Algorithms, OOP, System Design, SDLC
 
 ## Contact
 
