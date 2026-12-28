@@ -7,23 +7,21 @@ I build web products end to end, from requirements to deployment, with Python, T
 
 ## Selected work
 
-| Project | What it does | Stack |
-|---|---|---|
-| Food manufacturing ERP (client work) | Industry-deployed ERP covering six operational areas | Next.js, Django REST, PostgreSQL |
-| Pathology lab system (client work) | Lab management system live at a client's lab | Next.js, Fastify, TypeScript, Prisma, Docker |
-| Document redaction platform (Scaylar Technologies) | Sensitive-data detection with a verification loop and human review | Python, LLM tooling |
-| [E-commerce API](https://github.com/MuhammadOmerAbid/ecom-br) and [storefront](https://github.com/MuhammadOmerAbid/ecom-fr) | Home décor store with admin panel, inventory and payments | Next.js, TypeScript, Prisma, PostgreSQL |
-| [Ticket generator](https://github.com/MuhammadOmerAbid/ticket_generator) | Turns meeting transcripts into reviewed tasks and Jira tickets | Fathom, Jira |
-| [AI outreach system](https://github.com/MuhammadOmerAbid/ai-outreach-system) | Agents with human approval before anything is sent | Python |
+- **Food manufacturing ERP** (client work): industry-deployed across six operational areas. Next.js, Django REST, PostgreSQL.
+- **Pathology lab system** (client work): live at a client's lab. Next.js, Fastify, TypeScript, Prisma, Docker.
+- **Document redaction platform** (Scaylar Technologies): sensitive-data detection with a verification loop and human review.
+- **E-commerce platform** ([API](https://github.com/MuhammadOmerAbid/ecom-br), [storefront](https://github.com/MuhammadOmerAbid/ecom-fr)): store and admin panel with inventory and payments.
+- **[Ticket generator](https://github.com/MuhammadOmerAbid/ticket_generator):** turns meeting transcripts into reviewed tasks and Jira tickets.
+- **[AI outreach system](https://github.com/MuhammadOmerAbid/ai-outreach-system):** agents that wait for human approval before sending.
 
 ## Toolbox
 
-**Languages:** Python, TypeScript, JavaScript
-**Frontend:** React, Next.js, Tailwind CSS
-**Backend:** Django / DRF, FastAPI, Fastify, Node.js
-**Data:** PostgreSQL, MongoDB, Prisma, Supabase
-**AI:** LangChain, LangGraph, RAG, AI agents, Claude Code
-**Delivery:** Docker, GitHub Actions, Vercel, Railway, Playwright, Cypress
+- **Languages:** Python, TypeScript, JavaScript
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Django / DRF, FastAPI, Fastify, Node.js
+- **Data:** PostgreSQL, MongoDB, Prisma, Supabase
+- **AI:** LangChain, LangGraph, RAG, AI agents, Claude Code
+- **Delivery:** Docker, GitHub Actions, Vercel, Railway, Playwright, Cypress
 
 ## Contact
 
