@@ -23,7 +23,7 @@ I build web products end to end, from requirements to deployment, with Python, T
 - **Backend:** Django / DRF, FastAPI, Fastify, Node.js, REST APIs, JWT
 - **Data:** PostgreSQL, MongoDB, SQLite, Prisma, Supabase, Firebase
 - **AI:** LangChain, LangGraph, RAG, vector databases, AI agents, OpenAI, Anthropic and Gemini APIs, Claude Code
-- **Cloud & DevOps:** AWS (S3), Google Cloud, Docker, GitHub Actions, Vercel, Railway
+- **Cloud & DevOps:** AWS (S3), Google Cloud (deployment), Docker, GitHub Actions, Vercel, Railway
 - **Testing & tools:** Selenium, Cypress, Playwright, Postman, Git
 
 ## Contact
