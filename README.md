@@ -10,6 +10,8 @@ I build web products end to end, from requirements to deployment, with Python, T
 - **Food manufacturing ERP** (client work): industry-deployed across six operational areas. Next.js, Django REST, PostgreSQL.
 - **Pathology lab system** (client work): live at a client's lab. Next.js, Fastify, TypeScript, Prisma, Docker.
 - **Document redaction platform** (Scaylar Technologies): sensitive-data detection with a verification loop and human review.
+- **[HackathonHQ](https://github.com/MuhammadOmerAbid/HackathonHQ-):** hackathon management platform used at a university event with about 50 participants. Next.js, Django, Selenium.
+- **AI Resume Copilot:** job-match scoring, resume rewriting and mock interview questions. FastAPI, Next.js.
 
 ## Toolbox
 
