@@ -12,6 +12,7 @@ I build web products end to end, from requirements to deployment, with Python, T
 - **Document redaction platform** (Scaylar Technologies): sensitive-data detection with a verification loop and human review.
 - **[HackathonHQ](https://github.com/MuhammadOmerAbid/HackathonHQ-):** hackathon management platform used at a university event with about 50 participants. Next.js, Django, Selenium.
 - **AI Resume Copilot:** job-match scoring, resume rewriting and mock interview questions. FastAPI, Next.js.
+- **AI agent suite** (in active development): agents for managing social media and other platforms.
 
 ## Toolbox
 
