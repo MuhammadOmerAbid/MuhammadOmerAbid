@@ -18,12 +18,13 @@ I build web products end to end, from requirements to deployment, with Python, T
 
 ## Toolbox
 
-- **Languages:** Python, TypeScript, JavaScript
-- **Frontend:** React, Next.js, Tailwind CSS
-- **Backend:** Django / DRF, FastAPI, Fastify, Node.js
-- **Data:** PostgreSQL, MongoDB, Prisma, Supabase
-- **AI:** LangChain, LangGraph, RAG, AI agents, Claude Code
-- **Delivery:** Docker, GitHub Actions, Vercel, Railway, Playwright, Cypress
+- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C++
+- **Frontend:** React, Next.js, Tailwind CSS, Zustand
+- **Backend:** Django / DRF, FastAPI, Fastify, Node.js, REST APIs, JWT
+- **Data:** PostgreSQL, MongoDB, SQLite, Prisma, Supabase, Firebase
+- **AI:** LangChain, LangGraph, RAG, vector databases, AI agents, OpenAI, Anthropic and Gemini APIs, Claude Code
+- **Cloud & DevOps:** AWS (S3), Docker, GitHub Actions, Vercel, Railway
+- **Testing & tools:** Selenium, Cypress, Playwright, Postman, Git
 
 ## Contact
 
