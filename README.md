@@ -13,6 +13,7 @@ I build web products end to end, from requirements to deployment, with Python, T
 - **Sales value-intelligence platform** (Scaylar Technologies): turns case studies and benchmarks into sales material. Full-stack work across front end, back end and a shared database.
 - **[HackathonHQ](https://github.com/MuhammadOmerAbid/HackathonHQ-):** hackathon management platform used at a university event with about 50 participants. Next.js, Django, Selenium.
 - **AI Resume Copilot:** job-match scoring, resume rewriting and mock interview questions. FastAPI, Next.js.
+- **Conversational AI:** experience building LLM chat applications with LangChain, LangGraph and RAG.
 - **AI agent suite** (in active development): agents for managing social media and other platforms.
 
 ## Toolbox
