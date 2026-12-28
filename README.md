@@ -10,9 +10,6 @@ I build web products end to end, from requirements to deployment, with Python, T
 - **Food manufacturing ERP** (client work): industry-deployed across six operational areas. Next.js, Django REST, PostgreSQL.
 - **Pathology lab system** (client work): live at a client's lab. Next.js, Fastify, TypeScript, Prisma, Docker.
 - **Document redaction platform** (Scaylar Technologies): sensitive-data detection with a verification loop and human review.
-- **E-commerce platform** ([API](https://github.com/MuhammadOmerAbid/ecom-br), [storefront](https://github.com/MuhammadOmerAbid/ecom-fr)): store and admin panel with inventory and payments.
-- **[Ticket generator](https://github.com/MuhammadOmerAbid/ticket_generator):** turns meeting transcripts into reviewed tasks and Jira tickets.
-- **[AI outreach system](https://github.com/MuhammadOmerAbid/ai-outreach-system):** agents that wait for human approval before sending.
 
 ## Toolbox
 
