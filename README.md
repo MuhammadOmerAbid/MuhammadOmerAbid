@@ -24,7 +24,7 @@ I build web products end to end, from requirements to deployment, with Python, T
 - **Databases:** PostgreSQL, Prisma, MongoDB, SQLite, Supabase, Firebase
 - **AI / LLM:** LangChain, LangGraph, RAG, Vector Databases, Function Calling, AI Agents, Prompt Engineering, Hugging Face, OpenRouter, OpenAI API, Gemini API, Anthropic Claude API
 - **Data Science / ML:** Pandas, NumPy, scikit-learn
-- **Tools & DevOps:** Git, GitHub, Docker, CI/CD (GitHub Actions), Vercel, Railway, AWS (S3), Google Cloud (deployment), Selenium, Cypress, Playwright, Postman
+- **Tools & DevOps:** Git, GitHub, Docker, CI/CD (GitHub Actions), Vercel, Railway, AWS (S3), Google Cloud, Selenium, Cypress, Playwright, Postman
 - **Foundations:** Data Structures & Algorithms, OOP, System Design, SDLC
 
 ## Contact
